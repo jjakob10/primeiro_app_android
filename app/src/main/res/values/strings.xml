@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="calculate">Calcular</string>
+    <string name="salary">Salário (R$)</string>
+    <string name="monthly_salary">Salário mensal</string>
+    <string name="expends_complete">Gastos com saúde e educação</string>
+    <string name="expends">Gastos (R$)</string>
+    <string name="dependents">Dependentes</string>
+    <string name="n_dependents">Nº de dependentes</string>
+    <string name="default_value_tax">R$ 0</string>
+    <string name="your_tax">SEU IMPOSTO DE RENDA MENSAL:</string>
+    <string name="valid_value">Insira um valor de salário válido!</string>
+</resources>
